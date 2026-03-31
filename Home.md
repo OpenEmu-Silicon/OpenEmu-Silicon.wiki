@@ -1,0 +1,46 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nickybmon/OpenEmu-Silicon/main/docs/images/openemu-icon.png" width="96" alt="OpenEmu-Silicon"/>
+</p>
+
+# OpenEmu-Silicon Wiki
+
+Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rosetta required.
+
+**[Download the latest release →](https://github.com/nickybmon/OpenEmu-Silicon/releases)**
+
+---
+
+## User Guide
+
+- [[Getting Started]] — First launch, installing cores, importing your first game
+- [[BIOS Files]] — Which systems require BIOS files and how to install them
+- [[Importing Games]] — How to add ROMs and handle common import errors
+- [[CD-Based Games]] — CUE/BIN, multi-disc, CHD, and M3U setup
+- [[Save States]] — Automatic saves, quick save, manual save management
+- [[Transfer Save Files]] — Move saves between cores (GBA, SNES, PSP)
+- [[Box Art]] — How cover art works with ScreenScraper integration
+- [[Cheat Codes]] — How to enter and manage cheats
+- [[Controllers]] — Supported controllers, Input Monitoring permission, pairing guides
+
+## Troubleshooting
+
+- [[Troubleshooting: Reporting Problems]] ⚠️ — Read this before opening an issue
+- [[Troubleshooting: Console and Crash Reports]] — How to find and share logs
+- [[Troubleshooting: Input Problems]] — Keyboard or gamepad not working
+
+## Reference
+
+- [[Supported Systems]] — Full system list with cores, file extensions, and BIOS requirements
+- [[Compiling From Source]] — How to build OpenEmu-Silicon from the Xcode workspace
+
+---
+
+## Quick Facts
+
+| | |
+|---|---|
+| **Platform** | macOS 11.0 (Big Sur) or later |
+| **Architecture** | Apple Silicon (M1 / M2 / M3 / M4) — ARM64 native |
+| **Intel Macs** | Not supported |
+| **Notarized** | Yes — no Gatekeeper workaround needed |
+| **Repository** | [nickybmon/OpenEmu-Silicon](https://github.com/nickybmon/OpenEmu-Silicon) |
