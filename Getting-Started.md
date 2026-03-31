@@ -45,7 +45,7 @@ Drag and drop a ROM file onto the OpenEmu library window. That's it.
 
 ## Cover Art
 
-OpenEmu-Silicon integrates with [ScreenScraper.eu](https://screenscraper.eu) for automatic box art. Go to **OpenEmu → Preferences → Cover Art**, enter your ScreenScraper credentials (free account), and your library will fill in automatically.
+OpenEmu-Silicon integrates with [ScreenScraper](https://www.screenscraper.fr) for automatic box art. Go to **OpenEmu → Preferences → Cover Art**, enter your screenscraper.fr credentials (free account), and your library will fill in automatically.
 
 ---
 

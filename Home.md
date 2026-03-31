@@ -18,7 +18,7 @@ Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rose
 - [[CD-Based Games]] — CUE/BIN, multi-disc, CHD, and M3U setup
 - [[Save States]] — Automatic saves, quick save, manual save management
 - [[Transfer Save Files]] — Move saves between cores (GBA, SNES, PSP)
-- [[Box Art]] — How cover art works with ScreenScraper integration
+- [[Box Art]] — Setting up ScreenScraper for automatic cover art
 - [[Cheat Codes]] — How to enter and manage cheats
 - [[Controllers]] — Supported controllers, Input Monitoring permission, pairing guides
 
