@@ -21,6 +21,7 @@ Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rose
 - [[Box Art]] — Setting up ScreenScraper for automatic cover art
 - [[Cheat Codes]] — How to enter and manage cheats
 - [[Controllers]] — Supported controllers, Input Monitoring permission, pairing guides
+- [[Shaders]] — CRT, upscaling, and post-processing shader support (slang/RetroArch compatible)
 
 ## Troubleshooting
 
