@@ -39,6 +39,35 @@ Go to the **Save States** collection in the sidebar, right-click a state, and se
 
 ---
 
+## Incompatible Save States
+
+Some save states from older core versions are incompatible with the current ARM64 builds. Loading one would crash the app, so OpenEmu-Silicon checks for them on every launch. If any are found, a warning dialog appears listing the affected cores and count, with two options:
+
+- **Delete Save States** — removes them immediately
+- **Keep for Now** — leaves them in place so you can back up first (the dialog will appear again next launch)
+
+**We recommend backing up before deleting:**
+
+```bash
+cp -R ~/Library/Application\ Support/OpenEmu/Save\ States/ ~/Desktop/OpenEmu-Save-States-Backup/
+```
+
+Save states on disk live in `~/Library/Application Support/OpenEmu/Save States/`, organized by system. In-game saves (battery saves / SRAM) are stored separately in the ROM folder and are never affected.
+
+Affected cores:
+
+| Core | Condition |
+|------|-----------|
+| CrabEmu | All Game Gear, Master System, and SG-1000 saves (core replaced by Genesis Plus GX) |
+| DeSmuME | Saves from versions 0.9.10–0.9.11 only (0.9.12 saves are kept) |
+| Genesis Plus GX | Saves from versions 1.7.4–1.7.4.6 |
+| Mupen64Plus | Saves from versions 2.0–2.5.3 |
+| NeoPop | All saves (core removed) |
+| VisualBoyAdvance | All saves (core replaced by mGBA) |
+| Dolphin | All saves from the pre-integration Dolphin_Core |
+
+---
+
 ## Notes
 
 - Save states are tied to the core they were created with. If you switch cores for a game, old states won't load on the new core.

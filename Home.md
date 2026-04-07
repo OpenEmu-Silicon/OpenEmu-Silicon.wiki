@@ -10,6 +10,18 @@ Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rose
 
 ---
 
+## Switching from original OpenEmu?
+
+> **Back up your save states before your first launch.** Some older save states are incompatible with the ARM64 cores and will crash if loaded. The app will warn you and let you choose — but it's safest to have a backup ready. Run this first:
+>
+> ```bash
+> cp -R ~/Library/Application\ Support/OpenEmu/Save\ States/ ~/Desktop/OpenEmu-Save-States-Backup/
+> ```
+>
+> See [[Migrating from OpenEmu]] for the full list of affected cores and what to expect.
+
+---
+
 ## User Guide
 
 - [[Getting Started]] — First launch, installing cores, importing your first game

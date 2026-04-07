@@ -37,9 +37,18 @@ This happens in the background during startup and requires an internet connectio
 
 ### Save states are validated
 
-A small number of save state formats are incompatible between older core versions and the current ones. Loading an incompatible save state causes a crash, so the app removes them automatically on first launch.
+A small number of save state formats are incompatible between older core versions and the current ones. Loading an incompatible save state causes a crash, so the app checks for them on every launch and shows a warning dialog listing the affected cores and the number of incompatible states. You can choose to:
 
-> **Back up your save states before switching if you care about any of the following systems:**
+- **Delete Save States** — removes them immediately
+- **Keep for Now** — leaves them in place so you can back them up first (the warning will appear again next launch)
+
+> **We strongly recommend backing up your save states before switching:**
+>
+> ```bash
+> cp -R ~/Library/Application\ Support/OpenEmu/Save\ States/ ~/Desktop/OpenEmu-Save-States-Backup/
+> ```
+>
+> The following cores have incompatible save states:
 
 | Core | What gets removed |
 |------|------------------|
@@ -53,7 +62,7 @@ A small number of save state formats are incompatible between older core version
 
 **In-game saves (battery saves / SRAM) are not affected.** This only applies to save states — the snapshot-style saves you create with Cmd+S or from the HUD. Your in-game progress saved through the game's own save system lives in the ROM folder and is untouched.
 
-> **Note:** As of April 2026, the app removes incompatible saves silently without a warning dialog. This is a known issue tracked in [#126](https://github.com/nickybmon/OpenEmu-Silicon/issues/126). A warning before deletion is planned.
+> **Note:** As of v1.0.5, the app shows a warning dialog before removing incompatible saves, giving you the option to back up first. This was added in [#152](https://github.com/nickybmon/OpenEmu-Silicon/pull/152).
 
 ---
 
