@@ -47,6 +47,40 @@ Launch it directly:
 open ~/Library/Developer/Xcode/DerivedData/OpenEmu-metal-*/Build/Products/Debug/OpenEmu.app
 ```
 
+## Building Individual Cores
+
+The main `OpenEmu` scheme does not build core plugins. Each core has its own scheme. Use the scheme name shown in the table below:
+
+| Core | Scheme name |
+|------|-------------|
+| 3DO (4DO) | `OpenEmu + 4DO` |
+| GameCube / Wii | `Dolphin` |
+| Dreamcast | `OpenEmu + Flycast` |
+| Nintendo 64 | `OpenEmu + Mupen64Plus` |
+| Atari 2600 | `OpenEmu + Stella` |
+| SNES (BSNES) | `OpenEmu + BSNES` |
+
+Example — build the 3DO core:
+
+```bash
+xcodebuild \
+  -workspace OpenEmu-metal.xcworkspace \
+  -scheme "OpenEmu + 4DO" \
+  -configuration Debug \
+  -destination 'platform=macOS,arch=arm64' \
+  build 2>&1 | tail -10
+```
+
+> **Note:** The 4DO scheme was previously listed as "not configured for the build action" when using `-scheme 4DO`. The correct scheme is `OpenEmu + 4DO`. This was confirmed fixed in [PR #175](https://github.com/nickybmon/OpenEmu-Silicon/pull/175).
+
+After building a core, install it with the helper script:
+
+```bash
+./Scripts/install-core.sh 4DO
+```
+
+---
+
 ## Important: Core Plugins
 
 Building the `OpenEmu` scheme does **not** update the emulation cores installed in:

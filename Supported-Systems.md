@@ -21,7 +21,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Atari 5200 | [Atari800](https://atari800.github.io) 3.1.0 | `.a52`, `.bin` | Yes — `5200.rom` | ✅ |
 | Atari 7800 | [ProSystem](https://gitlab.com/jgemu/prosystem) 1.5.2 | `.a78` | No | ✅ |
 | Atari 8-bit | [Atari800](https://atari800.github.io) 3.1.0 | `.atr`, `.xex` | No | ✅ |
-| Atari Jaguar | [VirtualJaguar](https://github.com/OpenEmu/VirtualJaguar-Core) | `.j64`, `.jag` | No | ✅ |
+| Atari Jaguar | [VirtualJaguar](https://github.com/OpenEmu/VirtualJaguar-Core) | `.j64`, `.jag` | No | ⚠️ Core is available in Preferences → Cores but must be downloaded and installed first. If it doesn't appear, open Preferences → Cores and click the download button. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
 | Atari Lynx | [Mednafen](https://mednafen.github.io) | `.lnx` | Yes — `lynxboot.img` | ✅ |
 | ColecoVision | [JollyCV](https://github.com/OpenEmu/JollyCV-Core) 1.0.1 / [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.col`, `.rom` | No | ✅ |
 | Famicom Disk System | [Nestopia](https://gitlab.com/jgemu/nestopia) | `.fds` | Yes — `disksys.rom` | ✅ |
@@ -30,7 +30,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Game Boy Color | [Gambatte](https://gitlab.com/jgemu/gambatte) / [mGBA](https://mgba.io) | `.gbc` | No | ⚠️ Games run but GBC is not declared as a separate system in the core plists — no dedicated GBC library category |
 | Game Gear | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.gg` | No | ✅ |
 | Intellivision | [Bliss](https://github.com/jeremiah-sypult/BlissEmu) | `.bin`, `.int`, `.intv`, `.rom` | Yes — `exec.bin`, `grom.bin` | ✅ |
-| MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ✅ |
+| MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ⚠️ Core is available in Preferences → Cores but must be downloaded and installed first. If it doesn't appear, open Preferences → Cores and click the download button. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
 | Neo Geo Pocket | [Mednafen](https://mednafen.github.io) | `.ngp`, `.ngc` | No | ✅ |
 | Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) / [FCEU](https://github.com/TASEmulators/fceux) | `.nes` | No | ✅ |
 | Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.9 | `.n64`, `.v64`, `.z64` | No | ✅ |
@@ -54,7 +54,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Virtual Boy | [Mednafen](https://mednafen.github.io) | `.vb` | No | ✅ |
 | Watara Supervision | [Potator](https://github.com/alekmaul/potator) | `.sv` | No | ✅ |
 | WonderSwan | [Mednafen](https://mednafen.github.io) | `.ws`, `.wsc` | No | ✅ |
-| 3DO | [4DO](https://github.com/fourdo/fourdo) | `.iso`, `.cue` | No | ✅ |
+| 3DO | [4DO](https://github.com/fourdo/fourdo) | `.iso`, `.cue` | Yes — `panafz10.bin` | ⚠️ Builds and runs but no release binary yet — not downloadable from Preferences. Build from source using the `OpenEmu + 4DO` scheme. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
 
 \* SNES only needs BIOS for 3 specific games (SD Gundam GX, Hayazashi Nidan Morita Shogi 1 & 2). See [[BIOS Files]].
 
@@ -78,7 +78,7 @@ These systems appear in the app UI but there is no emulation core — games cann
 | System | Situation |
 |--------|-----------|
 | Arcade / MAME | ❌ System plugin fully configured. No MAME emulation core exists. Spike to evaluate ARM64 build feasibility tracked in [#136](https://github.com/nickybmon/OpenEmu-Silicon/issues/136). |
-| Commodore 64 | ❌ System plugin exists. No VICE core — the two candidate directories are empty. Full core integration required. |
+| Commodore 64 | ❌ System plugin exists. No VICE core — no source directory, no appcast, not in `oecores.xml`. Full core integration required. Frodo (an alternative C64 emulator) was ported to ARM64 by bazley82/OpenEmuARM64 but is not compatible with this fork's structure. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
 | PlayStation 2 | ❌ System plugin exists. No PS2 emulator has ever had a working OpenEmu wrapper. Very high complexity — not planned. |
 | Sega VMU | ❌ System plugin exists. The VMU is a Dreamcast memory card peripheral, not a standalone console — no emulator is expected here. |
 
