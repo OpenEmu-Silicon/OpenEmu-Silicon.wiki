@@ -90,7 +90,7 @@ Not planned for this fork:
 
 | System | Reason |
 |--------|--------|
-| Nintendo 3DS | [Azahar](https://github.com/azahar-emu/azahar) (Citra fork) ships native ARM64 macOS builds and has a libretro core that exposes a clean C API — the most viable path to an OpenEmu wrapper. High complexity, not currently planned, but no longer "no suitable emulator". |
+| Nintendo 3DS | [Azahar](https://github.com/azahar-emu/azahar) (Citra fork) ships native ARM64 macOS builds and has a libretro core that exposes a clean C API — the most viable path to an OpenEmu wrapper. High complexity, not currently planned, but no longer "no suitable emulator". Tracked in [#176](https://github.com/nickybmon/OpenEmu-Silicon/issues/176). |
 | PlayStation Vita | No suitable emulator with a clean embedding API. |
 | Nintendo Switch | Yuzu/Ryujinx are not suitable for plugin embedding. |
 
