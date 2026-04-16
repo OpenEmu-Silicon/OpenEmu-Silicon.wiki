@@ -40,9 +40,10 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | PC Engine CD / TurboGrafx-CD | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — `syscard3.pce` | ✅ |
 | PC-FX | [Mednafen](https://mednafen.github.io) | `.cue` | Yes — regional BIOS | ✅ |
 | Pokémon Mini | [PokeMini](https://github.com/pokerazor/pokemini) 0.6.0 | `.min` | No | ✅ |
+| GameCube | [Dolphin](https://dolphin-emu.org) | `.iso`, `.gcm`, `.gcz`, `.rvz`, `.ciso` | No | ✅ Available in Preferences → Cores. Save states from original OpenEmu (x86) are not compatible. |
 | Sega 32X | [picodrive](https://github.com/notaz/picodrive) 1.93 | `.bin`, `.32x` | No | ✅ |
 | Sega CD / Mega-CD | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [picodrive](https://github.com/notaz/picodrive) | `.cue` | Yes — regional BIOS | ✅ |
-| Sega Dreamcast | [Flycast](https://github.com/flyinghead/flycast) v2024.09.30 | `.gdi`, `.cdi` | Yes — `dc_boot.bin`, `dc_flash.bin` | ✅ |
+| Sega Dreamcast | [Flycast](https://github.com/flyinghead/flycast) v2024.09.30 | `.gdi`, `.cdi` | Yes — `dc_boot.bin`, `dc_flash.bin` | ✅ If a game shows a black screen on first launch, close and relaunch — it will work. |
 | Sega Genesis / Mega Drive | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) | `.bin`, `.gen`, `.md`, `.smd` | No | ✅ |
 | Sega Master System | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.sms` | No | ✅ |
 | Sega Saturn | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ⚠️ Core works but Saturn is not registered in oecores.xml — won't appear in Settings → Cores ([issue](https://github.com/nickybmon/OpenEmu-Silicon/issues)) |
@@ -53,8 +54,9 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Vectrex | [VecXGL](https://github.com/james7780/VecXGL) | `.bin`, `.gam`, `.vec` | No | ✅ |
 | Virtual Boy | [Mednafen](https://mednafen.github.io) | `.vb` | No | ✅ |
 | Watara Supervision | [Potator](https://github.com/alekmaul/potator) | `.sv` | No | ✅ |
+| Wii | [Dolphin](https://dolphin-emu.org) | `.iso`, `.wbfs`, `.ciso`, `.wad` | No | ⚠️ Included with the Dolphin core — experimental, not fully tested. ([#142](https://github.com/nickybmon/OpenEmu-Silicon/issues/142)) |
 | WonderSwan | [Mednafen](https://mednafen.github.io) | `.ws`, `.wsc` | No | ✅ |
-| 3DO | [4DO](https://github.com/fourdo/fourdo) | `.iso`, `.cue` | Yes — `panafz10.bin` | ⚠️ Builds and runs but no release binary yet — not downloadable from Preferences. Build from source using the `OpenEmu + 4DO` scheme. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
+| 3DO | [4DO](https://github.com/fourdo/fourdo) | `.iso`, `.cue` | Yes — `panafz10.bin` | ✅ Available in Preferences → Cores. |
 
 \* SNES only needs BIOS for 3 specific games (SD Gundam GX, Hayazashi Nidan Morita Shogi 1 & 2). See [[BIOS Files]].
 
@@ -64,8 +66,6 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 
 | System | Core | Status |
 |--------|------|--------|
-| GameCube | [Dolphin](https://dolphin-emu.org) | 🔧 Builds in workspace; audio, input, and save states still being worked on. Not available for download yet. ([#142](https://github.com/nickybmon/OpenEmu-Silicon/issues/142)) |
-| Wii | [Dolphin](https://dolphin-emu.org) | 🔧 Same Dolphin core as GameCube — same status. ([#142](https://github.com/nickybmon/OpenEmu-Silicon/issues/142)) |
 | Nintendo DS (melonDS) | [melonDS](https://melonds.kuribo64.net) | 🔧 DeSmuME is the current stopgap. melonDS is the long-term replacement. ([#133](https://github.com/nickybmon/OpenEmu-Silicon/issues/133)) |
 | Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | 🔧 Integrated but broken — black screen on launch. Needs Metal renderer and core update. ([#131](https://github.com/nickybmon/OpenEmu-Silicon/issues/131), [#137](https://github.com/nickybmon/OpenEmu-Silicon/issues/137)) |
 
