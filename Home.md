@@ -34,6 +34,7 @@ Native Apple Silicon port of OpenEmu. Runs natively on M-series Macs — no Rose
 - [[Cheat Codes]] — How to enter and manage cheats
 - [[Controllers]] — Supported controllers, Input Monitoring permission, pairing guides
 - [[Shaders]] — CRT, upscaling, and post-processing shader support (slang/RetroArch compatible)
+- [[RetroAchievements]] — Earn and track achievements in classic games via retroachievements.org
 
 ## Troubleshooting
 
