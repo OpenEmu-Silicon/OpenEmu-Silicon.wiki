@@ -68,9 +68,7 @@ OpenEmu-Silicon integrates the open-source [rcheevos](https://github.com/RetroAc
 
 ## Hardcore mode
 
-Hardcore mode disables save states, rewind, and fast-forward for leaderboard eligibility — only real skill counts. Enable it in **Preferences → Achievements → Hardcore mode**.
-
-When hardcore mode is active, existing save states for the current game are suspended and cannot be loaded until you turn it off. Achievements earned in hardcore mode are credited as hardcore unlocks on your RetroAchievements profile.
+Hardcore mode (earning achievements without save states or rewind) is not yet supported. Unlocks in this release are earned in standard (softcore) mode.
 
 ---
 
