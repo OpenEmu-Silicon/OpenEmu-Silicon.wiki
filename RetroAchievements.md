@@ -38,7 +38,19 @@ That's it. Load any supported game and achievements are tracked automatically fr
 
 ## Supported systems
 
-RetroAchievements support in this release covers **Game Boy Advance (GBA)** via the mGBA core. Support for additional systems will be added in future releases as each core is integrated.
+RetroAchievements is supported across **9 cores and 7 systems** as of v1.0.7:
+
+| System | Core |
+|--------|------|
+| Game Boy Advance | mGBA |
+| Game Boy / Game Boy Color | mGBA, Gambatte |
+| Super Nintendo | SNES9x, BSNES |
+| NES / Famicom | FCEU, Nestopia |
+| Genesis / Mega Drive | Genesis Plus GX |
+| Master System / Game Gear | Genesis Plus GX |
+| Sega CD / SG-1000 | Genesis Plus GX |
+
+More systems are planned. See the [RetroAchievements rollout tracker](https://github.com/nickybmon/OpenEmu-Silicon/issues/258) for what's coming next.
 
 ---
 
@@ -56,7 +68,9 @@ OpenEmu-Silicon integrates the open-source [rcheevos](https://github.com/RetroAc
 
 ## Hardcore mode
 
-Hardcore mode (earning achievements without save states or rewind) is not yet supported. Unlocks in this release are earned in standard (softcore) mode.
+Hardcore mode disables save states, rewind, and fast-forward for leaderboard eligibility — only real skill counts. Enable it in **Preferences → Achievements → Hardcore mode**.
+
+When hardcore mode is active, existing save states for the current game are suspended and cannot be loaded until you turn it off. Achievements earned in hardcore mode are credited as hardcore unlocks on your RetroAchievements profile.
 
 ---
 

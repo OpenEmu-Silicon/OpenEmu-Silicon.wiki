@@ -10,6 +10,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | ⚠️ Partial | Installs but has known issues |
 | 🔧 In progress | Active development — not ready for general use |
 | ❌ No core | System plugin exists in the UI; no emulator core yet |
+| 🏆 | [RetroAchievements](https://retroachievements.org) supported — see [[RetroAchievements]] for setup |
 
 ---
 
@@ -25,15 +26,15 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Atari Lynx | [Mednafen](https://mednafen.github.io) | `.lnx` | Yes — `lynxboot.img` | ✅ |
 | ColecoVision | [JollyCV](https://github.com/OpenEmu/JollyCV-Core) 1.0.1 / [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.col`, `.rom` | No | ✅ |
 | Famicom Disk System | [Nestopia](https://gitlab.com/jgemu/nestopia) | `.fds` | Yes — `disksys.rom` | ✅ |
-| Game Boy | [Gambatte](https://gitlab.com/jgemu/gambatte) 0.5.1 | `.gb` | No | ✅ |
-| Game Boy Advance | [mGBA](https://mgba.io) 0.10.5 | `.gba` | No | ✅ |
-| Game Boy Color | [Gambatte](https://gitlab.com/jgemu/gambatte) / [mGBA](https://mgba.io) | `.gbc` | No | ⚠️ Games run but GBC is not declared as a separate system in the core plists — no dedicated GBC library category |
-| Game Gear | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.gg` | No | ✅ |
+| Game Boy | [Gambatte](https://gitlab.com/jgemu/gambatte) 0.5.2 | `.gb` | No | ✅ 🏆 |
+| Game Boy Advance | [mGBA](https://mgba.io) 0.10.6 | `.gba` | No | ✅ 🏆 |
+| Game Boy Color | [Gambatte](https://gitlab.com/jgemu/gambatte) / [mGBA](https://mgba.io) | `.gbc` | No | ⚠️ 🏆 Games run but GBC is not declared as a separate system in the core plists — no dedicated GBC library category |
+| Game Gear | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.gg` | No | ✅ 🏆 |
 | Intellivision | [Bliss](https://github.com/jeremiah-sypult/BlissEmu) | `.bin`, `.int`, `.intv`, `.rom` | Yes — `exec.bin`, `grom.bin` | ✅ |
 | MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ⚠️ Core is available in Preferences → Cores but must be downloaded and installed first. If it doesn't appear, open Preferences → Cores and click the download button. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
 | Neo Geo Pocket | [Mednafen](https://mednafen.github.io) | `.ngp`, `.ngc` | No | ✅ |
-| Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) / [FCEU](https://github.com/TASEmulators/fceux) | `.nes` | No | ✅ |
-| Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.9 | `.n64`, `.v64`, `.z64` | No | ✅ |
+| Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) 1.52.1 / [FCEU](https://github.com/TASEmulators/fceux) 2.6.7 | `.nes` | No | ✅ 🏆 |
+| Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.11 | `.n64`, `.v64`, `.z64` | No | ✅ |
 | Nintendo DS | [DeSmuME](https://desmume.org) | `.nds` | No | ✅ |
 | Odyssey² / Videopac+ | [O2EM](https://sourceforge.net/projects/o2em/) 1.16 | `.bin` | Yes — `o2rom.bin` | ✅ |
 | PC Engine / TurboGrafx-16 | [Mednafen](https://mednafen.github.io) | `.pce` | No | ✅ |
@@ -42,21 +43,21 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Pokémon Mini | [PokeMini](https://github.com/pokerazor/pokemini) 0.6.0 | `.min` | No | ✅ |
 | GameCube | [Dolphin](https://dolphin-emu.org) | `.iso`, `.gcm`, `.gcz`, `.rvz`, `.ciso` | No | ✅ Available in Preferences → Cores. Save states from original OpenEmu (x86) are not compatible. |
 | Sega 32X | [picodrive](https://github.com/notaz/picodrive) 1.93 | `.bin`, `.32x` | No | ✅ |
-| Sega CD / Mega-CD | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [picodrive](https://github.com/notaz/picodrive) | `.cue` | Yes — regional BIOS | ✅ |
+| Sega CD / Mega-CD | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [picodrive](https://github.com/notaz/picodrive) | `.cue` | Yes — regional BIOS | ✅ 🏆 |
 | Sega Dreamcast | [Flycast](https://github.com/flyinghead/flycast) v2024.09.30 | `.gdi`, `.cdi` | Yes — `dc_boot.bin`, `dc_flash.bin` | ✅ If a game shows a black screen on first launch, close and relaunch — it will work. |
-| Sega Genesis / Mega Drive | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) | `.bin`, `.gen`, `.md`, `.smd` | No | ✅ |
-| Sega Master System | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.sms` | No | ✅ |
+| Sega Genesis / Mega Drive | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) 1.7.5.2 | `.bin`, `.gen`, `.md`, `.smd` | No | ✅ 🏆 |
+| Sega Master System | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.sms` | No | ✅ 🏆 |
 | Sega Saturn | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ⚠️ Core works but Saturn is not registered in oecores.xml — won't appear in Settings → Cores ([issue](https://github.com/nickybmon/OpenEmu-Silicon/issues)) |
-| SG-1000 | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) | `.sg` | No | ✅ |
-| Sony PlayStation | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ✅ |
+| SG-1000 | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) | `.sg` | No | ✅ 🏆 |
+| Sony PlayStation | [Mednafen](https://mednafen.github.io) 1.26.2 | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ✅ |
 | Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | `.iso`, `.cso` | No | ⚠️ Black screen on launch — core needs rework ([#131](https://github.com/nickybmon/OpenEmu-Silicon/issues/131)) |
-| Super Nintendo (SNES) | [Snes9x](https://github.com/snes9xgit/snes9x) 1.63 | `.sfc`, `.smc` | No* | ✅ |
+| Super Nintendo (SNES) | [Snes9x](https://github.com/snes9xgit/snes9x) 1.63.1 / [BSNES](https://github.com/bsnes-emu/bsnes) | `.sfc`, `.smc` | No* | ✅ 🏆 |
 | Vectrex | [VecXGL](https://github.com/james7780/VecXGL) | `.bin`, `.gam`, `.vec` | No | ✅ |
 | Virtual Boy | [Mednafen](https://mednafen.github.io) | `.vb` | No | ✅ |
 | Watara Supervision | [Potator](https://github.com/alekmaul/potator) | `.sv` | No | ✅ |
 | Wii | [Dolphin](https://dolphin-emu.org) | `.iso`, `.wbfs`, `.ciso`, `.wad` | No | ⚠️ Included with the Dolphin core — experimental, not fully tested. ([#142](https://github.com/nickybmon/OpenEmu-Silicon/issues/142)) |
 | WonderSwan | [Mednafen](https://mednafen.github.io) | `.ws`, `.wsc` | No | ✅ |
-| 3DO | [4DO](https://github.com/fourdo/fourdo) | `.iso`, `.cue` | Yes — `panafz10.bin` | ✅ Available in Preferences → Cores. |
+| 3DO | [4DO](https://github.com/fourdo/fourdo) 2.3.1 | `.iso`, `.cue` | Yes — `panafz10.bin` | ✅ |
 
 \* SNES only needs BIOS for 3 specific games (SD Gundam GX, Hayazashi Nidan Morita Shogi 1 & 2). See [[BIOS Files]].
 

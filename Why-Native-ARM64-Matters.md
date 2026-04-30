@@ -34,13 +34,13 @@ The macOS 26.4 notification is worth paying attention to — if you're still on 
 ## What this build does differently
 
 **Native ARM64 cores**
-Every emulation core in this build — all 27 of them — has been ported to ARM64 and compiles natively for Apple Silicon. No Rosetta translation at any layer.
+Every emulation core in this build — 30+ systems — has been ported to ARM64 and compiles natively for Apple Silicon. No Rosetta translation at any layer.
 
 **Metal renderer**
 The original OpenEmu used OpenGL, which Apple deprecated in 2018. This build uses Metal, Apple's native graphics API. Beyond being the supported path, Metal gives the renderer direct access to GPU features on Apple Silicon chips.
 
 **Active maintenance**
-The original project hasn't had a release since 2022. This fork has been actively developed: new cores added (PSP via PPSSPP, N64 revived via Mupen64Plus, Dreamcast migrated to Flycast), core versions updated (SNES9x 1.63, mGBA 0.10.5), and full macOS 26 (Tahoe) compatibility verified.
+The original project hasn't had a release since 2022. This fork has been actively developed: new cores added (PSP via PPSSPP, N64 revived via Mupen64Plus, Dreamcast migrated to Flycast), core versions updated (SNES9x 1.63.1, mGBA 0.10.6), [RetroAchievements](https://retroachievements.org) integrated across 9 cores, and full macOS 26 (Tahoe) compatibility verified.
 
 ---
 
