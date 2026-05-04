@@ -40,14 +40,34 @@ Open **Preferences → Cores**, find the system, and select the official core fr
 
 ## Which cores work
 
-RetroArch cores that render using software (CPU) work correctly through the bridge. Cores that require a GPU context (OpenGL/Vulkan) crash on launch — they show **"GPU required"** in the core picker as a reminder.
+Not every RetroArch core works yet — here's why, and how to tell at a glance which ones do.
 
-| Status | Examples |
-|--------|---------|
-| ✅ Works | mGBA (GBA/GB/GBC), Gambatte (GB/GBC), Nestopia (NES), Snes9x (SNES), Beetle PSX (PlayStation), PPSSPP (PSP — has internal software fallback), VICE x64 (C64), FB Alpha 2012 CPS-2 (Arcade) |
-| ❌ GPU required — not yet supported | Flycast (Dreamcast), Dolphin (GameCube/Wii), Mupen64Plus-Next (N64), melonDS (DS) |
+### Why some cores don't work
 
-melonDS has a software renderer in its settings, but the RetroArch port requests a hardware context at startup before the renderer option can be changed — so it crashes under the current bridge. GPU rendering support is tracked in [issue #221](https://github.com/nickybmon/OpenEmu-Silicon/issues/221).
+Every emulator has to draw frames to the screen. Most older-console emulators do this entirely in software — the CPU does the work and hands OpenEmu a finished image. Those work fine through the bridge.
+
+A handful of cores — mostly for systems that had 3D graphics (Nintendo 64, Dreamcast, GameCube/Wii) and some DS emulators — draw frames directly using the Mac's GPU via OpenGL or Vulkan. The bridge doesn't yet have a way to set up that GPU connection for a third-party core, so those cores crash on launch.
+
+**How to tell before you try:** cores that require GPU rendering show **"— GPU required"** next to their name in the Select Core dropdown. Selecting one will install it, but launching a game will fail until GPU support lands in the bridge (tracked in [issue #221](https://github.com/nickybmon/OpenEmu-Silicon/issues/221)).
+
+### Core compatibility table
+
+| Status | Core (system) |
+|--------|--------------|
+| ✅ Works | Gambatte (Game Boy / GBC) |
+| ✅ Works | mGBA (GBA / GB / GBC) |
+| ✅ Works | Nestopia (NES / Famicom Disk System) |
+| ✅ Works | Snes9x (SNES) |
+| ✅ Works | Beetle PSX (PlayStation) |
+| ✅ Works | PPSSPP (PSP) — uses an internal software fallback |
+| ✅ Works | VICE x64 (Commodore 64) |
+| ✅ Works | FB Alpha 2012 CPS-2 (Arcade) |
+| ❌ GPU required | Mupen64Plus-Next (Nintendo 64) |
+| ❌ GPU required | Flycast (Dreamcast) |
+| ❌ GPU required | Dolphin (GameCube / Wii) |
+| ❌ GPU required | melonDS (Nintendo DS) — has a software renderer, but the RetroArch port requests a GPU context at startup before that option can take effect |
+
+If a core you want isn't in the list above, it's likely because it isn't installed in RetroArch yet, or its `.info` file maps it to a system OpenEmu doesn't recognise. See Troubleshooting below.
 
 ---
 
