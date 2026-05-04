@@ -48,7 +48,7 @@ Every emulator has to draw frames to the screen. Most older-console emulators do
 
 A handful of cores — mostly for systems that had 3D graphics (Nintendo 64, Dreamcast, GameCube/Wii) and some DS emulators — draw frames directly using the Mac's GPU via OpenGL or Vulkan. The bridge doesn't yet have a way to set up that GPU connection for a third-party core, so those cores crash on launch.
 
-**How to tell before you try:** cores that require GPU rendering show **"— GPU required"** next to their name in the Select Core dropdown. Selecting one will install it, but launching a game will fail until GPU support lands in the bridge (tracked in [issue #221](https://github.com/nickybmon/OpenEmu-Silicon/issues/221)).
+**How to tell before you try:** cores that require GPU rendering show **"— not yet supported"** next to their name in the Select Core dropdown. You can still select and install them, but launching a game will fail until GPU support lands in the bridge (tracked in [issue #221](https://github.com/nickybmon/OpenEmu-Silicon/issues/221)).
 
 ### Core compatibility table
 
