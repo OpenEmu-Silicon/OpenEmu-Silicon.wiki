@@ -40,14 +40,14 @@ Open **Preferences → Cores**, find the system, and select the official core fr
 
 ## Which cores work
 
-RetroArch cores that render using software (CPU) work correctly through the bridge. Cores that require a GPU context do not work yet — they will crash on launch.
+RetroArch cores that render using software (CPU) work correctly through the bridge. Cores that require a GPU context (OpenGL/Vulkan) crash on launch — they show **"GPU required"** in the core picker as a reminder.
 
 | Status | Examples |
 |--------|---------|
-| ✅ Works | mGBA (GBA/GB/GBC), Gambatte (GB/GBC), Nestopia (NES), Snes9x (SNES), Mupen64Plus-Next (N64), Beetle PSX (PlayStation), PPSSPP (PSP), melonDS (DS), VICE x64 (C64) |
-| ❌ Not yet supported | Flycast (Dreamcast), Dolphin (GameCube/Wii) — requires GPU rendering support in the bridge |
+| ✅ Works | mGBA (GBA/GB/GBC), Gambatte (GB/GBC), Nestopia (NES), Snes9x (SNES), Beetle PSX (PlayStation), PPSSPP (PSP — has internal software fallback), VICE x64 (C64), FB Alpha 2012 CPS-2 (Arcade) |
+| ❌ GPU required — not yet supported | Flycast (Dreamcast), Dolphin (GameCube/Wii), Mupen64Plus-Next (N64), melonDS (DS) |
 
-GPU rendering support is tracked in [issue #221](https://github.com/nickybmon/OpenEmu-Silicon/issues/221).
+melonDS has a software renderer in its settings, but the RetroArch port requests a hardware context at startup before the renderer option can be changed — so it crashes under the current bridge. GPU rendering support is tracked in [issue #221](https://github.com/nickybmon/OpenEmu-Silicon/issues/221).
 
 ---
 
