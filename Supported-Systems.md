@@ -35,7 +35,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Neo Geo Pocket | [Mednafen](https://mednafen.github.io) | `.ngp`, `.ngc` | No | ✅ |
 | Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) 1.52.1 / [FCEU](https://github.com/TASEmulators/fceux) 2.6.7 | `.nes` | No | ✅ 🏆 |
 | Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.11 | `.n64`, `.v64`, `.z64` | No | ✅ |
-| Nintendo DS | [DeSmuME](https://desmume.org) | `.nds` | No | Not yet |
+| Nintendo DS | [DeSmuME](https://desmume.org) | `.nds` | No | ⚠️ Not working currently |
 | Odyssey² / Videopac+ | [O2EM](https://sourceforge.net/projects/o2em/) 1.16 | `.bin` | Yes — `o2rom.bin` | ✅ |
 | PC Engine / TurboGrafx-16 | [Mednafen](https://mednafen.github.io) | `.pce` | No | ✅ |
 | PC Engine CD / TurboGrafx-CD | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — `syscard3.pce` | ✅ |
