@@ -46,9 +46,11 @@ Games with multiple discs need an `.m3u` playlist file. OpenEmu-Silicon can crea
 
 ### Automatic (recommended)
 
-When you drag a folder containing multiple disc images for the same game into OpenEmu, the app detects the discs and generates the `.m3u` file automatically. The game appears as a single entry in your library with disc-swap support already wired up — no manual file editing required.
+Put all discs' files in the same folder before importing. Then drag **any one disc's `.cue` file** (e.g. Disc 1) into OpenEmu.
 
-> **Tip:** For this to work reliably, all disc images should follow standard naming conventions (e.g. `Game Title (Disc 1).cue`, `Game Title (Disc 2).cue`). Drag the entire folder, not individual files.
+If the filename follows a standard multi-disc naming convention — `(Disc N)`, `[CD N]`, `(Disk N)`, and similar patterns — OpenEmu detects the other discs in the same folder, generates the `.m3u` automatically, and imports everything as a single library entry with disc-swap support already wired up.
+
+> **Requirements:** All disc files must be in the **same folder** before you import, and each disc's filename must include a standard disc marker like `(Disc 1)`, `(Disc 2)`, `[CD 1]`, etc. Games with non-standard or inconsistent naming will not be detected — use the manual method below instead.
 
 ### Manual
 
