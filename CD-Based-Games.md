@@ -42,9 +42,17 @@ CD-based games require more setup than cartridge ROMs. Follow this guide careful
 
 ## Multi-Disc Games (M3U)
 
-Games with multiple discs need an `.m3u` playlist file.
+Games with multiple discs need an `.m3u` playlist file. OpenEmu-Silicon can create this for you automatically, or you can create it by hand.
 
-**Step-by-step:**
+### Automatic (recommended)
+
+When you drag a folder containing multiple disc images for the same game into OpenEmu, the app detects the discs and generates the `.m3u` file automatically. The game appears as a single entry in your library with disc-swap support already wired up — no manual file editing required.
+
+> **Tip:** For this to work reliably, all disc images should follow standard naming conventions (e.g. `Game Title (Disc 1).cue`, `Game Title (Disc 2).cue`). Drag the entire folder, not individual files.
+
+### Manual
+
+If you need to create the `.m3u` yourself:
 
 1. Put all discs' files in the **same folder**.
 2. Create a plain text file with a `.m3u` extension (e.g. `Final Fantasy VII (USA).m3u`).

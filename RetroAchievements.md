@@ -38,7 +38,7 @@ That's it. Load any supported game and achievements are tracked automatically fr
 
 ## Supported systems
 
-RetroAchievements is supported across **9 cores and 7 systems** as of v1.0.7:
+RetroAchievements is supported across **9 cores and 7 systems**:
 
 | System | Core |
 |--------|------|
@@ -50,7 +50,17 @@ RetroAchievements is supported across **9 cores and 7 systems** as of v1.0.7:
 | Master System / Game Gear | Genesis Plus GX |
 | Sega CD / SG-1000 | Genesis Plus GX |
 
-More systems are planned. See the [RetroAchievements rollout tracker](https://github.com/nickybmon/OpenEmu-Silicon/issues/258) for what's coming next.
+### Coming next
+
+Rollout is continuing in phases. Track each phase in the linked issue:
+
+| Phase | Systems |
+|-------|---------|
+| [Phase 2](https://github.com/nickybmon/OpenEmu-Silicon/issues/366) | Nintendo 64, PlayStation, PC Engine / TurboGrafx-16, PC Engine CD, Atari Lynx, Neo Geo Pocket, Sega 32X, Sega CD, Dreamcast, GameCube, Wii |
+| [Phase 3](https://github.com/nickybmon/OpenEmu-Silicon/issues/367) | Sega Saturn, Virtual Boy, WonderSwan, PC-FX |
+| [Phase 4](https://github.com/nickybmon/OpenEmu-Silicon/issues/368) | Nintendo DS, PSP, Atari 2600/5200/7800/8-bit, ColecoVision, MSX, Intellivision, 3DO, Odyssey², Vectrex, Pokémon Mini, Watara Supervision, Commodore 64 |
+
+> **Known issue:** On some slow-loading ROMs, achievements may not register on first launch. Closing and relaunching the game resolves it. ([#425](https://github.com/nickybmon/OpenEmu-Silicon/issues/425))
 
 ---
 
