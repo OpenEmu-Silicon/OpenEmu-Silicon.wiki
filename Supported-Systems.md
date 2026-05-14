@@ -49,7 +49,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Sega Saturn | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ⚠️ Core works but Saturn is not registered in oecores.xml — won't appear in Settings → Cores ([issue](https://github.com/nickybmon/OpenEmu-Silicon/issues)) |
 | SG-1000 | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) | `.sg` | No | ✅ 🏆 |
 | Sony PlayStation | [Mednafen](https://mednafen.github.io) 1.26.2 | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ✅ |
-| Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | `.iso`, `.cso` | No | ⚠️ Black screen on launch — core needs rework ([#131](https://github.com/nickybmon/OpenEmu-Silicon/issues/131)) |
+| Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | `.iso`, `.cso` | No | ✅ |
 | Super Nintendo (SNES) | [Snes9x](https://github.com/snes9xgit/snes9x) 1.63.1 / [BSNES](https://github.com/bsnes-emu/bsnes) | `.sfc`, `.smc` | No* | ✅ 🏆 |
 | Vectrex | [VecXGL](https://github.com/james7780/VecXGL) | `.bin`, `.gam`, `.vec` | No | ✅ |
 | Virtual Boy | [Mednafen](https://mednafen.github.io) | `.vb` | No | ✅ Rendering improvement in progress: red-viper VIP render-time emulation ([#439](https://github.com/nickybmon/OpenEmu-Silicon/issues/439)) |
