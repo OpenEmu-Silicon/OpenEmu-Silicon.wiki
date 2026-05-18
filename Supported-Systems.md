@@ -35,6 +35,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Neo Geo Pocket | [Mednafen](https://mednafen.github.io) | `.ngp`, `.ngc` | No | ✅ |
 | Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) 1.52.1 / [FCEU](https://github.com/TASEmulators/fceux) 2.6.7 | `.nes` | No | ✅ 🏆 |
 | Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.11 | `.n64`, `.v64`, `.z64` | No | ✅ Upgrades in progress: mupen64plus-core 2.5.9 → 2.6.0 ([#486](https://github.com/nickybmon/OpenEmu-Silicon/issues/486)), GLideN64 2.0 → 4.0 ([#487](https://github.com/nickybmon/OpenEmu-Silicon/issues/487)) |
+| Nintendo DS | [DeSmuME](https://desmume.org) 0.9.14 | `.nds` | No | ✅ Available in Preferences → Cores. Runtime validation should cover ROM boot, video, audio, input, save states, and dual-screen display. ([#541](https://github.com/nickybmon/OpenEmu-Silicon/issues/541)) |
 | Odyssey² / Videopac+ | [O2EM](https://sourceforge.net/projects/o2em/) 1.16 | `.bin` | Yes — `o2rom.bin` | ✅ |
 | PC Engine / TurboGrafx-16 | [Mednafen](https://mednafen.github.io) | `.pce` | No | ✅ |
 | PC Engine CD / TurboGrafx-CD | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — `syscard3.pce` | ✅ |
@@ -66,7 +67,6 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 
 | System | Core | Status |
 |--------|------|--------|
-| Nintendo DS | [DeSmuME](https://desmume.org) | 🔧 No ARM64 build has shipped. DeSmuME integration from the TASEmulators upstream is tracked in [#484](https://github.com/nickybmon/OpenEmu-Silicon/issues/484). NDS cannot be played yet. |
 | Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | 🔧 Integrated but broken — black screen on launch. Needs Metal renderer and core update. ([#131](https://github.com/nickybmon/OpenEmu-Silicon/issues/131), [#137](https://github.com/nickybmon/OpenEmu-Silicon/issues/137)) |
 
 ---
