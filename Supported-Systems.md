@@ -23,7 +23,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Atari 5200 | [Atari800](https://atari800.github.io) 3.1.0 | `.a52`, `.bin` | Yes — `5200.rom` | ✅ |
 | Atari 7800 | [ProSystem](https://gitlab.com/jgemu/prosystem) 1.5.2 | `.a78` | No | ✅ |
 | Atari 8-bit | [Atari800](https://atari800.github.io) 3.1.0 | `.atr`, `.xex` | No | ✅ |
-| Atari Jaguar | [VirtualJaguar](https://github.com/OpenEmu/VirtualJaguar-Core) | `.j64`, `.jag` | No | ⚠️ Core is available in Preferences → Cores but must be downloaded and installed first. If it doesn't appear, open Preferences → Cores and click the download button. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
+| Atari Jaguar | [VirtualJaguar](https://github.com/OpenEmu/VirtualJaguar-Core) | `.j64`, `.jag` | No | ⚠️ |
 | Atari Lynx | [Mednafen](https://mednafen.github.io) | `.lnx` | Yes — `lynxboot.img` | ✅ |
 | ColecoVision | [JollyCV](https://github.com/OpenEmu/JollyCV-Core) 1.0.1 / [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.col`, `.rom` | No | ✅ |
 | Famicom Disk System | [Nestopia](https://gitlab.com/jgemu/nestopia) | `.fds` | Yes — `disksys.rom` | ✅ 🏆 |
@@ -32,7 +32,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Game Boy Color | [Gambatte](https://gitlab.com/jgemu/gambatte) / [mGBA](https://mgba.io) | `.gbc` | No | ✅ 🏆 |
 | Game Gear | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.gg` | No | ✅ 🏆 |
 | Intellivision | [Bliss](https://github.com/jeremiah-sypult/BlissEmu) | `.bin`, `.int`, `.intv`, `.rom` | Yes — `exec.bin`, `grom.bin` | ✅ |
-| MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ⚠️ Core is available in Preferences → Cores but must be downloaded and installed first. If it doesn't appear, open Preferences → Cores and click the download button. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
+| MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ⚠️ |
 | Neo Geo Pocket | [Mednafen](https://mednafen.github.io) | `.ngp`, `.ngc` | No | ✅ |
 | Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) 1.52.1 / [FCEU](https://github.com/TASEmulators/fceux) 2.6.7 | `.nes` | No | ✅ 🏆 |
 | Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.11 | `.n64`, `.v64`, `.z64` | No | ✅ 🏆 |
