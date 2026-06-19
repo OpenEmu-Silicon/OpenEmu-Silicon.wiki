@@ -42,7 +42,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | PC Engine CD / TurboGrafx-CD | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — `syscard3.pce` | ✅ |
 | PC-FX | [Mednafen](https://mednafen.github.io) | `.cue` | Yes — regional BIOS | ✅ |
 | Pokémon Mini | [PokeMini](https://github.com/pokerazor/pokemini) 0.6.0 | `.min` | No | ✅ |
-| GameCube | [Dolphin](https://dolphin-emu.org) | `.iso`, `.gcm`, `.gcz`, `.rvz`, `.ciso` | No | ✅ Available in Preferences → Cores. Save states from original OpenEmu (x86) are not compatible. |
+| GameCube | [Dolphin](https://dolphin-emu.org) | `.iso`, `.gcm`, `.gcz`, `.rvz`, `.ciso` | No | ✅ |
 | Sega 32X | [picodrive](https://github.com/notaz/picodrive) 1.93 | `.bin`, `.32x` | No | ✅ |
 | Sega CD / Mega-CD | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [picodrive](https://github.com/notaz/picodrive) | `.cue` | Yes — regional BIOS | ✅ 🏆 |
 | Sega Dreamcast | [Flycast](https://github.com/flyinghead/flycast) v2024.09.30 | `.gdi`, `.cdi` | Yes — `dc_boot.bin`, `dc_flash.bin` | ✅ If a game shows a black screen on first launch, close and relaunch — it will work. |
@@ -54,9 +54,9 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | `.iso`, `.cso` | No | ✅ |
 | Super Nintendo (SNES) | [Snes9x](https://github.com/snes9xgit/snes9x) 1.63.1 / [BSNES](https://github.com/bsnes-emu/bsnes) | `.sfc`, `.smc` | No* | ✅ 🏆 |
 | Vectrex | [VecXGL](https://github.com/james7780/VecXGL) | `.bin`, `.gam`, `.vec` | No | ✅ |
-| Virtual Boy | [Mednafen](https://mednafen.github.io) | `.vb` | No | ✅ Rendering improvement in progress: red-viper VIP render-time emulation ([#439](https://github.com/nickybmon/OpenEmu-Silicon/issues/439)) |
+| Virtual Boy | [Mednafen](https://mednafen.github.io) | `.vb` | No | ✅ |
 | Watara Supervision | [Potator](https://github.com/alekmaul/potator) | `.sv` | No | ✅ |
-| Wii | [Dolphin](https://dolphin-emu.org) | `.iso`, `.wbfs`, `.ciso`, `.wad` | No | ✅, still being tested |
+| Wii | [Dolphin](https://dolphin-emu.org) | `.iso`, `.wbfs`, `.ciso`, `.wad` | No | ✅ still being tested |
 | WonderSwan | [Mednafen](https://mednafen.github.io) | `.ws`, `.wsc` | No | ✅ |
 | 3DO | [4DO](https://github.com/fourdo/fourdo) 2.3.1 | `.iso`, `.cue` | Yes — `panafz10.bin` | ✅ |
 
