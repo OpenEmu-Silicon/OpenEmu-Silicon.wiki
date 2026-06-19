@@ -69,6 +69,8 @@ A handful of cores — mostly for systems that had 3D graphics (Nintendo 64, Dre
 
 If a core you want isn't in the list above, it's likely because it isn't installed in RetroArch yet, or its `.info` file maps it to a system OpenEmu doesn't recognise. See Troubleshooting below.
 
+> **Arcade now has a native core.** OpenEmu Silicon ships a native [MAME](https://www.mamedev.org) 0.250 core — prefer it for arcade games (**Preferences → Cores → Arcade**) rather than a RetroArch core. The FB Alpha 2012 entry above remains available as an alternative. See [[Supported-Systems]].
+
 ---
 
 ## Troubleshooting
