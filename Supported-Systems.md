@@ -10,7 +10,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | ⚠️ Partial | Installs but has known issues |
 | 🔧 In progress | Active development — not ready for general use |
 | ❌ No core | System plugin exists in the UI; no emulator core yet |
-| 🏆 | [RetroAchievements](https://retroachievements.org) supported — see [[RetroAchievements]] for setup |
+| 🏆 RA Enabled | [RetroAchievements](https://retroachievements.org) supported — see [[RetroAchievements]] for setup |
 
 ---
 
