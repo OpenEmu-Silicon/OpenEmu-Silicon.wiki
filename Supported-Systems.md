@@ -25,7 +25,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Atari Jaguar | [VirtualJaguar](https://github.com/OpenEmu/VirtualJaguar-Core) | `.j64`, `.jag` | No | ⚠️ Core is available in Preferences → Cores but must be downloaded and installed first. If it doesn't appear, open Preferences → Cores and click the download button. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
 | Atari Lynx | [Mednafen](https://mednafen.github.io) | `.lnx` | Yes — `lynxboot.img` | ✅ |
 | ColecoVision | [JollyCV](https://github.com/OpenEmu/JollyCV-Core) 1.0.1 / [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.col`, `.rom` | No | ✅ |
-| Famicom Disk System | [Nestopia](https://gitlab.com/jgemu/nestopia) | `.fds` | Yes — `disksys.rom` | ✅ |
+| Famicom Disk System | [Nestopia](https://gitlab.com/jgemu/nestopia) | `.fds` | Yes — `disksys.rom` | ✅ 🏆 |
 | Game Boy | [Gambatte](https://gitlab.com/jgemu/gambatte) 0.5.2 | `.gb` | No | ✅ 🏆 |
 | Game Boy Advance | [mGBA](https://mgba.io) 0.10.6 | `.gba` | No | ✅ 🏆 |
 | Game Boy Color | [Gambatte](https://gitlab.com/jgemu/gambatte) / [mGBA](https://mgba.io) | `.gbc` | No | ✅ 🏆 |
@@ -34,7 +34,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ⚠️ Core is available in Preferences → Cores but must be downloaded and installed first. If it doesn't appear, open Preferences → Cores and click the download button. ([#172](https://github.com/nickybmon/OpenEmu-Silicon/issues/172)) |
 | Neo Geo Pocket | [Mednafen](https://mednafen.github.io) | `.ngp`, `.ngc` | No | ✅ |
 | Nintendo (NES) / Famicom | [Nestopia](https://gitlab.com/jgemu/nestopia) 1.52.1 / [FCEU](https://github.com/TASEmulators/fceux) 2.6.7 | `.nes` | No | ✅ 🏆 |
-| Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.11 | `.n64`, `.v64`, `.z64` | No | ✅ Upgrades in progress: mupen64plus-core 2.5.9 → 2.6.0 ([#486](https://github.com/nickybmon/OpenEmu-Silicon/issues/486)), GLideN64 2.0 → 4.0 ([#487](https://github.com/nickybmon/OpenEmu-Silicon/issues/487)) |
+| Nintendo 64 | [Mupen64Plus](https://mupen64plus.org) 2.5.11 | `.n64`, `.v64`, `.z64` | No | ✅ 🏆 Upgrades in progress: mupen64plus-core 2.5.9 → 2.6.0 ([#486](https://github.com/nickybmon/OpenEmu-Silicon/issues/486)), GLideN64 2.0 → 4.0 ([#487](https://github.com/nickybmon/OpenEmu-Silicon/issues/487)) |
 | Nintendo DS | [DeSmuME](https://desmume.org) 0.9.14 | `.nds` | No | ✅ Available in Preferences → Cores. Runtime validation should cover ROM boot, video, audio, input, save states, and dual-screen display. ([#541](https://github.com/nickybmon/OpenEmu-Silicon/issues/541)) |
 | Odyssey² / Videopac+ | [O2EM](https://sourceforge.net/projects/o2em/) 1.16 | `.bin` | Yes — `o2rom.bin` | ✅ |
 | PC Engine / TurboGrafx-16 | [Mednafen](https://mednafen.github.io) | `.pce` | No | ✅ |
@@ -49,7 +49,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Sega Master System | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.sms` | No | ✅ 🏆 |
 | Sega Saturn | [Mednafen](https://mednafen.github.io) | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ⚠️ Core works but Saturn is not registered in oecores.xml — won't appear in Settings → Cores ([issue](https://github.com/nickybmon/OpenEmu-Silicon/issues)) |
 | SG-1000 | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) | `.sg` | No | ✅ 🏆 |
-| Sony PlayStation | [Mednafen](https://mednafen.github.io) 1.26.2 | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ✅ |
+| Sony PlayStation | [Mednafen](https://mednafen.github.io) 1.26.2 | `.cue`, `.ccd`, `.m3u` | Yes — regional BIOS | ✅ 🏆 |
 | Sony PSP | [PPSSPP](https://github.com/hrydgard/ppsspp) | `.iso`, `.cso` | No | ✅ |
 | Super Nintendo (SNES) | [Snes9x](https://github.com/snes9xgit/snes9x) 1.63.1 / [BSNES](https://github.com/bsnes-emu/bsnes) | `.sfc`, `.smc` | No* | ✅ 🏆 |
 | Vectrex | [VecXGL](https://github.com/james7780/VecXGL) | `.bin`, `.gam`, `.vec` | No | ✅ |

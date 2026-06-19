@@ -38,17 +38,22 @@ That's it. Load any supported game and achievements are tracked automatically fr
 
 ## Supported systems
 
-RetroAchievements is supported across **9 cores and 7 systems**:
+RetroAchievements is supported across **9 cores and 12 systems**:
 
 | System | Core |
 |--------|------|
-| Game Boy Advance | mGBA |
-| Game Boy / Game Boy Color | mGBA, Gambatte |
-| Super Nintendo | SNES9x, BSNES |
 | NES / Famicom | FCEU, Nestopia |
-| Genesis / Mega Drive | Genesis Plus GX |
-| Master System / Game Gear | Genesis Plus GX |
-| Sega CD / SG-1000 | Genesis Plus GX |
+| Famicom Disk System | Nestopia |
+| Super Nintendo | SNES9x, BSNES |
+| Game Boy / Game Boy Color | Gambatte |
+| Game Boy Advance | mGBA |
+| Nintendo 64 | Mupen64Plus |
+| Sega Genesis / Mega Drive | Genesis Plus GX |
+| Sega CD | Genesis Plus GX |
+| Master System | Genesis Plus GX |
+| Game Gear | Genesis Plus GX |
+| SG-1000 | Genesis Plus GX |
+| PlayStation | Mednafen |
 
 ### Coming next
 
@@ -56,7 +61,7 @@ Rollout is continuing in phases. Track each phase in the linked issue:
 
 | Phase | Systems |
 |-------|---------|
-| [Phase 2](https://github.com/nickybmon/OpenEmu-Silicon/issues/366) | Nintendo 64, PlayStation, PC Engine / TurboGrafx-16, PC Engine CD, Atari Lynx, Neo Geo Pocket, Sega 32X, Sega CD, Dreamcast, GameCube, Wii |
+| [Phase 2](https://github.com/nickybmon/OpenEmu-Silicon/issues/366) | PC Engine / TurboGrafx-16, PC Engine CD, Atari Lynx, Neo Geo Pocket, Sega 32X, Dreamcast, GameCube, Wii |
 | [Phase 3](https://github.com/nickybmon/OpenEmu-Silicon/issues/367) | Sega Saturn, Virtual Boy, WonderSwan, PC-FX |
 | [Phase 4](https://github.com/nickybmon/OpenEmu-Silicon/issues/368) | Nintendo DS, PSP, Atari 2600/5200/7800/8-bit, ColecoVision, MSX, Intellivision, 3DO, Odyssey², Vectrex, Pokémon Mini, Watara Supervision, Commodore 64 |
 
