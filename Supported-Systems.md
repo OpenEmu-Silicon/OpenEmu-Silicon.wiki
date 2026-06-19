@@ -18,6 +18,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 
 | System | Core | File Extensions | BIOS Required | Status |
 |--------|------|----------------|---------------|--------|
+| Arcade / MAME | [MAME](https://www.mamedev.org) 0.250 | `.zip`, `.chd` | Some games need BIOS or parent ROM sets | ✅ Native core, newly added. ROMs must match MAME 0.250 ROM sets. Please report issues. |
 | Atari 2600 | [Stella](https://stella-emu.github.io) 3.9.3 | `.a26`, `.bin` | No | ✅ |
 | Atari 5200 | [Atari800](https://atari800.github.io) 3.1.0 | `.a52`, `.bin` | Yes — `5200.rom` | ✅ |
 | Atari 7800 | [ProSystem](https://gitlab.com/jgemu/prosystem) 1.5.2 | `.a78` | No | ✅ |
