@@ -17,6 +17,12 @@ Without this permission, OpenEmu cannot read keyboard or controller input at all
 
 > The setting says "keyboard monitoring" but it covers all input devices, including wired and wireless controllers. OpenEmu cannot read passwords — macOS blocks that regardless.
 
+### Migrating from the original OpenEmu?
+
+If you previously had the original (non-Apple Silicon) OpenEmu installed, you may see an existing "OpenEmu" entry in Input Monitoring that looks correct — same name, same icon. **This entry belongs to the old app, not OpenEmu-Silicon.** macOS treats them as separate applications (different bundle identifier and code signature), so toggling the old entry has no effect on OpenEmu-Silicon.
+
+**Fix:** Remove the legacy "OpenEmu" entry, then add OpenEmu-Silicon using the `+` button. Keyboard and controller mapping should work immediately after relaunching.
+
 ---
 
 ## 2. Grant Bluetooth Permission for Wireless Controllers (macOS 12+)
