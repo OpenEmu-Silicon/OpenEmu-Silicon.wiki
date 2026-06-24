@@ -32,12 +32,13 @@ The code format you enter has to match what the system's emulator core understan
 | System | Supported formats | Example |
 |--------|-------------------|---------|
 | **Nintendo 64** | GameShark v1/v2 only — exactly **12 hex characters** per code (8-char address + 4-char value) | `8033B21D 0064` |
-| **NES** | Game Genie (6 or 8 chars), raw hex `XXXX:YY`, compare `XXXX?CC:YY`, Pro Action Rocky | `SXIOPO`, `0064:08` |
+| **NES / Famicom Disk System** | Game Genie (6 or 8 chars), raw hex `XXXX:YY`, compare `XXXX?CC:YY`, Pro Action Rocky | `SXIOPO`, `0064:08` |
 | **SNES** | Game Genie, Pro Action Replay | `DD62-6DDD`, `7E0DBE:63` |
 | **Game Boy / Game Boy Color** | Game Genie (with hyphens), GameShark (no hyphens) | `01FF6FC1` (GS), `09A-B6F-FFB` (GG) |
 | **Game Boy Advance** | GameShark / Action Replay (handled by mGBA) | varies — see Game Boy Advance code databases |
-| **Genesis / Mega Drive / Master System / Game Gear** | Game Genie, Action Replay | `RYGA-A6X4` |
-| **PlayStation** | GameShark | varies |
+| **Genesis / Mega Drive / Master System / Game Gear / Sega CD / SG-1000** | Game Genie, Action Replay | `RYGA-A6X4` |
+| **Nintendo DS** | Action Replay | varies — see DS code databases |
+| **ColecoVision** | Raw hex patches | varies |
 
 Multi-line cheats can be joined with `+` for any system. For example: `code1+code2+code3`.
 
@@ -48,6 +49,41 @@ If a code type isn't listed for your system, it isn't supported by the current c
 The most common pitfall is N64 codes. Modern cheat archives often publish **GameShark Pro v3** or **Action Replay** codes for N64, which are **16 hex characters** (8 address + 8 value). These look very similar to the 12-character codes that work in OpenEmu, but they're a different format that the bundled core (Mupen64Plus) doesn't understand.
 
 If your N64 code is 16 characters per line (e.g. `031A5344 00004320`), it won't work in OpenEmu. Look for a 12-character version (e.g. `8033B21D 0064`) instead.
+
+---
+
+## Systems Without Cheat Code Support
+
+The following systems do not have a cheat menu in OpenEmu-Silicon. The magic wand icon will not appear in the HUD while playing these games — this is intentional, not a bug.
+
+**Mednafen-based systems** (all handled by the Mednafen core, which does not currently implement cheat support):
+
+| System |
+|--------|
+| PC Engine / TurboGrafx-16 |
+| PC Engine CD / TurboGrafx-CD |
+| PlayStation |
+| Sega Saturn |
+| Virtual Boy |
+| WonderSwan / WonderSwan Color |
+| Neo Geo Pocket / Neo Geo Pocket Color |
+| Atari Lynx |
+| PC-FX |
+
+**Other systems without cheat support:**
+
+| System | Core |
+|--------|------|
+| Atari 2600 | Stella |
+| Atari 7800 | ProSystem |
+| Sega 32X | PicoDrive |
+| Sega Dreamcast | Flycast |
+| GameCube | Dolphin |
+| Wii | Dolphin |
+| 3DO | 4DO |
+| Intellivision | Bliss |
+| Odyssey² | O2EM |
+| Arcade | MAME |
 
 ---
 
