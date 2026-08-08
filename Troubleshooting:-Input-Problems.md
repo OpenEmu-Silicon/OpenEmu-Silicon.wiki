@@ -19,9 +19,12 @@ Without this permission, OpenEmu cannot read keyboard or controller input at all
 
 ### Migrating from the original OpenEmu?
 
-If you previously had the original (non-Apple Silicon) OpenEmu installed, you may see an existing "OpenEmu" entry in Input Monitoring that looks correct — same name, same icon. **This entry belongs to the old app, not OpenEmu-Silicon.** macOS treats them as separate applications (different bundle identifier and code signature), so toggling the old entry has no effect on OpenEmu-Silicon.
+If you previously had the original (non-Apple Silicon) OpenEmu installed, you may see an existing "OpenEmu" entry in Input Monitoring that looks correct — same name, same icon. OpenEmu-Silicon intentionally keeps the same underlying identifier as the original app, but is built and signed independently, so macOS can end up with a stale or conflicting permission record left over from the old install. Toggling that entry off and back on doesn't always clear it.
 
-**Fix:** Remove the legacy "OpenEmu" entry, then add OpenEmu-Silicon using the `+` button. Keyboard and controller mapping should work immediately after relaunching.
+**Fix, in order:**
+1. Remove the existing "OpenEmu" entry from the Input Monitoring list, then add it back using the `+` button and relaunch.
+2. If that doesn't work, use **Help → Reset Input Monitoring Permission…** in the OpenEmu-Silicon menu bar (available from the version that shipped this fix onward). This clears the stale permission record directly and re-prompts you to grant it — you'll need to enter an administrator password.
+3. If neither works, fully quit OpenEmu, delete it from your Applications folder, and drag a fresh copy back in from the DMG before granting the permission again. This has resolved the issue for users when the steps above didn't.
 
 ---
 
