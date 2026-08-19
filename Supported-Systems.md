@@ -29,7 +29,7 @@ All systems run natively on Apple Silicon (ARM64). No Rosetta required.
 | Famicom Disk System | [Nestopia](https://gitlab.com/jgemu/nestopia) | `.fds` | Yes — `disksys.rom` | ✅ 🏆 |
 | Game Boy | [Gambatte](https://gitlab.com/jgemu/gambatte) 0.5.2 | `.gb` | No | ✅ 🏆 |
 | Game Boy Advance | [mGBA](https://mgba.io) 0.10.6 | `.gba` | No | ✅ 🏆 |
-| Game Boy Color | [Gambatte](https://gitlab.com/jgemu/gambatte) / [mGBA](https://mgba.io) | `.gbc` | No | ✅ 🏆 |
+| Game Boy Color | [Gambatte](https://gitlab.com/jgemu/gambatte) | `.gbc` | No | ✅ 🏆 |
 | Game Gear | [Genesis Plus GX](https://github.com/ekeeke/Genesis-Plus-GX) / [CrabEmu](https://github.com/OpenEmu/CrabEmu-Core) | `.gg` | No | ✅ 🏆 |
 | Intellivision | [Bliss](https://github.com/jeremiah-sypult/BlissEmu) | `.bin`, `.int`, `.intv`, `.rom` | Yes — `exec.bin`, `grom.bin` | ✅ |
 | MSX | [blueMSX](https://github.com/OpenEmu/blueMSX-Core) 2.8.3 | `.rom`, `.mx1`, `.mx2` | No | ⚠️ |
