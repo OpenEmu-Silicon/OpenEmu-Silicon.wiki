@@ -4,6 +4,8 @@ OpenEmu has a built-in Cheat Code and Cheat Search manager. You can enter codes 
 
 OpenEmu also bundles a small database of verified cheats for some popular games. When you load one of those games, the built-in cheats appear automatically in the cheats menu — no typing required.
 
+Huge shoutout to @leocck for all their hard work on these features
+
 ---
 
 ## How to Add and Use Cheat Codes
