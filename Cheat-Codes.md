@@ -192,7 +192,7 @@ The following systems do not have a cheat menu in OpenEmu-Silicon (yet). The **C
 
 ---
 
-## Where to Find Other Cheat Codes
+## Where to Find More Cheat Codes
 
 Besides the **Browse Online Cheats** menu, you have still alternatives to find cheat codes. Different systems have different reliable sources. Here's what works well for OpenEmu:
 
