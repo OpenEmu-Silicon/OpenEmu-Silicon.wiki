@@ -141,11 +141,13 @@ Click **Reset** to clear all results and start a fresh scan.
 
 ## Supported systems
 
-Cheat Codes / Search is available for the following systems.
+Cheat Codes / Search are available for the following systems.
 
 | System | Core |
 |--------|------|
+| Arcade | MAME |
 | Atari 2600 | Stella |
+| Atari Lynx | Mednafen |
 | ColecoVision | CrabEmu |
 | Famicom Disk System | Nestopia |
 | Game Boy | Gambatte |
@@ -154,15 +156,22 @@ Cheat Codes / Search is available for the following systems.
 | Game Gear | GenesisPlus |
 | Genesis / Mega Drive | GenesisPlus |
 | Master System | GenesisPlus |
+| Neo Geo Pocket | Mednafen |
 | NES / Famicom | FCEU |
 | NES / Famicom | Nestopia |
 | Nintendo 64 | Mupen64Plus |
 | Nintendo DS | DeSmuME |
+| PC Engine / TurboGrafx-16 | Mednafen |
+| PC Engine CD / TurboGrafx-CD | Mednafen |
+| PC-FX | Mednafen |
 | PlayStation | Mednafen |
 | Sega CD | GenesisPlus |
+| Sega Saturn | Mednafen |
 | SG-1000 | GenesisPlus |
 | SNES / Super Famicom | BSNES |
 | SNES / Super Famicom | SNES9x |
+| Virtual Boy | Mednafen |
+| WonderSwan / WonderSwan Color | Mednafen |
 
 ---
 
@@ -173,22 +182,20 @@ The following systems do not have a cheat menu in OpenEmu-Silicon (yet). The **C
 | System |
 |--------|
 | 3DO |
-| Arcade |
+| Atari 5200 |
 | Atari 7800 |
-| Atari Lynx |
+| Atari Jaguar |
 | GameCube |
 | Intellivision |
-| Neo Geo Pocket / Neo Geo Pocket Color |
+| MSX |
 | Odyssey² |
-| PC Engine / TurboGrafx-16 |
-| PC Engine CD / TurboGrafx-CD |
-| PC-FX |
+| Playstation Portable |
+| Pokemon Mini |
 | Sega 32X |
 | Sega Dreamcast |
-| Sega Saturn |
-| Virtual Boy |
+| Vectrex |
+| Watara Supervision |
 | Wii |
-| WonderSwan / WonderSwan Color |
 
 ---
 
