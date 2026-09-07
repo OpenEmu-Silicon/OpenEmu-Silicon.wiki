@@ -29,6 +29,35 @@ Your codes persist between sessions and are saved per-game (matched by ROM hash)
 
 ---
 
+## Supported Formats by System
+
+The code format you enter has to match what the system's emulator core understands. Codes copied from the wrong format will be silently ignored — the cheat will appear in the menu but have no in-game effect.
+
+| System | Supported formats | Example |
+|--------|-------------------|---------|
+| **Nintendo 64** | GameShark v1/v2 only — exactly **12 hex characters** per code (8-char address + 4-char value) | `8033B21D 0064` |
+| **NES / Famicom Disk System** | Game Genie (6 or 8 chars), raw hex `XXXX:YY`, compare `XXXX?CC:YY`, Pro Action Rocky | `SXIOPO`, `0064:08` |
+| **SNES** | Game Genie, Pro Action Replay | `DD62-6DDD`, `7E0DBE:63` |
+| **Game Boy / Game Boy Color** | Game Genie (with hyphens), GameShark (no hyphens) | `01FF6FC1` (GS), `09A-B6F-FFB` (GG) |
+| **Game Boy Advance** | GameShark / Action Replay (handled by mGBA) | varies — see Game Boy Advance code databases |
+| **Genesis / Mega Drive / Master System / Game Gear / Sega CD / SG-1000** | Game Genie, Action Replay | `RYGA-A6X4` |
+| **Nintendo DS** | Action Replay | varies — see DS code databases |
+| **ColecoVision** | Raw hex patches | varies |
+| **Atari 2600** | Raw hex patches (`ADDRESS:VALUE`) | `80:FF` |
+| **PlayStation** | GameShark (12 hex chars: type byte + address + value) | `80097BA0 270F` |
+
+Multi-line cheats can be joined with `+` for any system. For example: `code1+code2+code3`.
+
+If a code type isn't listed for your system, it isn't supported by the current core. Raw memory addresses (some online cheat databases publish those instead of formatted codes) are not supported except where listed above.
+
+### N64 cheats: a note on code formats
+
+The most common pitfall is N64 codes. Modern cheat archives often publish **GameShark Pro v3** or **Action Replay** codes for N64, which are **16 hex characters** (8 address + 8 value). These look very similar to the 12-character codes that work in OpenEmu, but they're a different format that the bundled core (Mupen64Plus) doesn't understand.
+
+If your N64 code is 16 characters per line (e.g. `031A5344 00004320`), it won't work in OpenEmu. Look for a 12-character version (e.g. `8033B21D 0064`) instead.
+
+---
+
 ## Browse Online Cheats
 
 Browse Online Cheats finds cheats for the game you're playing from built-in **cheat code databases** and lets you import them with one click. Because OpenEmu already knows your system and core, the codes it imports are always in the correct format.
@@ -70,35 +99,6 @@ When you remove an imported cheat, OpenEmu may ask "Did this cheat code work for
 ### Your feedback stays with you
 
 Status marks and notes are saved on your machine, per game, so they're still there next time you come back to that game.
-
----
-
-## Supported Formats by System
-
-The code format you enter has to match what the system's emulator core understands. Codes copied from the wrong format will be silently ignored — the cheat will appear in the menu but have no in-game effect.
-
-| System | Supported formats | Example |
-|--------|-------------------|---------|
-| **Nintendo 64** | GameShark v1/v2 only — exactly **12 hex characters** per code (8-char address + 4-char value) | `8033B21D 0064` |
-| **NES / Famicom Disk System** | Game Genie (6 or 8 chars), raw hex `XXXX:YY`, compare `XXXX?CC:YY`, Pro Action Rocky | `SXIOPO`, `0064:08` |
-| **SNES** | Game Genie, Pro Action Replay | `DD62-6DDD`, `7E0DBE:63` |
-| **Game Boy / Game Boy Color** | Game Genie (with hyphens), GameShark (no hyphens) | `01FF6FC1` (GS), `09A-B6F-FFB` (GG) |
-| **Game Boy Advance** | GameShark / Action Replay (handled by mGBA) | varies — see Game Boy Advance code databases |
-| **Genesis / Mega Drive / Master System / Game Gear / Sega CD / SG-1000** | Game Genie, Action Replay | `RYGA-A6X4` |
-| **Nintendo DS** | Action Replay | varies — see DS code databases |
-| **ColecoVision** | Raw hex patches | varies |
-| **Atari 2600** | Raw hex patches (`ADDRESS:VALUE`) | `80:FF` |
-| **PlayStation** | GameShark (12 hex chars: type byte + address + value) | `80097BA0 270F` |
-
-Multi-line cheats can be joined with `+` for any system. For example: `code1+code2+code3`.
-
-If a code type isn't listed for your system, it isn't supported by the current core. Raw memory addresses (some online cheat databases publish those instead of formatted codes) are not supported except where listed above.
-
-### N64 cheats: a note on code formats
-
-The most common pitfall is N64 codes. Modern cheat archives often publish **GameShark Pro v3** or **Action Replay** codes for N64, which are **16 hex characters** (8 address + 8 value). These look very similar to the 12-character codes that work in OpenEmu, but they're a different format that the bundled core (Mupen64Plus) doesn't understand.
-
-If your N64 code is 16 characters per line (e.g. `031A5344 00004320`), it won't work in OpenEmu. Look for a 12-character version (e.g. `8033B21D 0064`) instead.
 
 ---
 
@@ -192,7 +192,7 @@ The following systems do not have a cheat menu in OpenEmu-Silicon (yet). The **C
 
 ---
 
-## Where to Find Cheat Codes
+## Where to Find Other Cheat Codes
 
 Besides the **Browse Online Cheats** menu, you have still alternatives to find cheat codes. Different systems have different reliable sources. Here's what works well for OpenEmu:
 
