@@ -70,7 +70,7 @@ These systems appear in the app UI but there is no emulation core — games cann
 
 | System | Situation |
 |--------|-----------|
-| Commodore 64 | ⚠️ No native core. VICE x64 is playable via the RetroArch local core picker — see [[Using-RetroArch-Cores]]. Known issue: keyboard input causes crashes. ([#390](https://github.com/nickybmon/OpenEmu-Silicon/issues/390)) |
+| Commodore 64 | ❌ System plugin exists. RetroArch core support was removed in 1.3.1, so there is no core available — a native VICE port is planned. ([#546](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues/546)) |
 | PlayStation 2 | ❌ System plugin exists. No PS2 emulator has ever had a working OpenEmu wrapper. Very high complexity — not planned. |
 | Sega VMU | ❌ System plugin exists. The VMU is a Dreamcast memory card peripheral, not a standalone console — no emulator is expected here. |
 
