@@ -2,7 +2,7 @@
 
 ## Download and Install
 
-1. Go to the **[Releases page](https://github.com/nickybmon/OpenEmu-Silicon/releases)** and download the latest `.dmg`.
+1. Go to the **[Releases page](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/releases)** and download the latest `.dmg`.
 2. Open the DMG and drag **OpenEmu.app** to your Applications folder.
 3. Launch OpenEmu. The app is notarized by Apple — no Gatekeeper workaround or `xattr` command is needed.
 

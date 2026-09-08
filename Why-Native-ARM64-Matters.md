@@ -62,7 +62,7 @@ Battery life and thermals are also meaningfully better — Rosetta adds overhead
 
 Your game library, save files, and save states are all stored in `~/Library/Application Support/OpenEmu/` and are fully compatible. You don't need to reimport anything.
 
-1. Download the latest DMG from the [Releases](https://github.com/nickybmon/OpenEmu-Silicon/releases) page
+1. Download the latest DMG from the [Releases](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/releases) page
 2. Open it and drag OpenEmu-Silicon to Applications
 3. Launch it — your library will appear exactly as you left it
 

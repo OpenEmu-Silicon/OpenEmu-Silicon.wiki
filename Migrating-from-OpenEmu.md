@@ -62,7 +62,7 @@ A small number of save state formats are incompatible between older core version
 
 **In-game saves (battery saves / SRAM) are not affected.** This only applies to save states — the snapshot-style saves you create with Cmd+S or from the HUD. Your in-game progress saved through the game's own save system lives in the ROM folder and is untouched.
 
-> **Note:** As of v1.0.5, the app shows a warning dialog before removing incompatible saves, giving you the option to back up first. This was added in [#152](https://github.com/nickybmon/OpenEmu-Silicon/pull/152).
+> **Note:** As of v1.0.5, the app shows a warning dialog before removing incompatible saves, giving you the option to back up first. This was added in [#152](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/pull/152).
 
 ---
 
@@ -142,4 +142,4 @@ This usually means the library database path has changed. Go to Preferences → 
 The ARM64 core download may not have completed. Check your internet connection, then go to Preferences → Cores and click "Install" for any cores listed as not installed.
 
 **A game that worked in the original OpenEmu doesn't launch now.**
-Check the [Known Issues](https://github.com/nickybmon/OpenEmu-Silicon/issues) tracker. If it's not there, open an issue with your Mac model, macOS version, and the system/game you're trying to run.
+Check the [Known Issues](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues) tracker. If it's not there, open an issue with your Mac model, macOS version, and the system/game you're trying to run.

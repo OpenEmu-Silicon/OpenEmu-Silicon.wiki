@@ -6,8 +6,8 @@ Read this before opening an issue. Most problems have a known solution.
 
 ## Before Reporting
 
-- **Search existing issues** at [github.com/nickybmon/OpenEmu-Silicon/issues](https://github.com/nickybmon/OpenEmu-Silicon/issues) — your problem may already be tracked. If it is, add useful new information in a comment rather than opening a duplicate.
-- **Use the latest release.** Only the current release is supported. Check [Releases](https://github.com/nickybmon/OpenEmu-Silicon/releases) and update first.
+- **Search existing issues** at [github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues) — your problem may already be tracked. If it is, add useful new information in a comment rather than opening a duplicate.
+- **Use the latest release.** Only the current release is supported. Check [Releases](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/releases) and update first.
 - **Read the relevant guide** — many common issues are covered in [[Importing Games]], [[BIOS Files]], [[CD-Based Games]], and [[Troubleshooting: Input Problems]].
 
 ---
@@ -18,7 +18,7 @@ Read this before opening an issue. Most problems have a known solution.
 |-----------|--------------|
 | Apple Silicon Macs (M1–M4) running macOS 11.0+ | Intel Macs |
 | macOS 11 (Big Sur) through macOS 26 (Tahoe) | Hackintosh / patched macOS |
-| Official releases from [Releases](https://github.com/nickybmon/OpenEmu-Silicon/releases) | Builds you compiled yourself (unless reporting a build issue with reproduction steps) |
+| Official releases from [Releases](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/releases) | Builds you compiled yourself (unless reporting a build issue with reproduction steps) |
 
 ---
 
@@ -49,7 +49,7 @@ codesign --force --sign - ~/Library/Application\ Support/OpenEmu/Cores/*.oecorep
 
 ## What to Include in a Bug Report
 
-Use the [Bug report template](https://github.com/nickybmon/OpenEmu-Silicon/issues/new?template=bug_report.md) and include:
+Use the [Bug report template](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues/new?template=bug_report.yml) and include:
 
 - **Mac model and chip** (e.g. M2 MacBook Pro 14")
 - **macOS version** (e.g. macOS 15.3 Sequoia)

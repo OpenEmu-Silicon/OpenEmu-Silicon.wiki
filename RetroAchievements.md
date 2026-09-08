@@ -61,11 +61,11 @@ Rollout is continuing in phases. Track each phase in the linked issue:
 
 | Phase | Systems |
 |-------|---------|
-| [Phase 2](https://github.com/nickybmon/OpenEmu-Silicon/issues/366) | PC Engine / TurboGrafx-16, PC Engine CD, Atari Lynx, Neo Geo Pocket, Sega 32X, Dreamcast, GameCube, Wii |
-| [Phase 3](https://github.com/nickybmon/OpenEmu-Silicon/issues/367) | Sega Saturn, Virtual Boy, WonderSwan, PC-FX |
-| [Phase 4](https://github.com/nickybmon/OpenEmu-Silicon/issues/368) | Nintendo DS, PSP, Atari 2600/5200/7800/8-bit, ColecoVision, MSX, Intellivision, 3DO, Odyssey², Vectrex, Pokémon Mini, Watara Supervision, Commodore 64 |
+| [Phase 2](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues/366) | PC Engine / TurboGrafx-16, PC Engine CD, Atari Lynx, Neo Geo Pocket, Sega 32X, Dreamcast, GameCube, Wii |
+| [Phase 3](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues/367) | Sega Saturn, Virtual Boy, WonderSwan, PC-FX |
+| [Phase 4](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues/368) | Nintendo DS, PSP, Atari 2600/5200/7800/8-bit, ColecoVision, MSX, Intellivision, 3DO, Odyssey², Vectrex, Pokémon Mini, Watara Supervision, Commodore 64 |
 
-> **Known issue:** On some slow-loading ROMs, achievements may not register on first launch. Closing and relaunching the game resolves it. ([#425](https://github.com/nickybmon/OpenEmu-Silicon/issues/425))
+> **Known issue:** On some slow-loading ROMs, achievements may not register on first launch. Closing and relaunching the game resolves it. ([#425](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues/425))
 
 ---
 

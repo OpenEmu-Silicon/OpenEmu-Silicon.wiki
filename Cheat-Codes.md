@@ -227,7 +227,7 @@ When using any external source, make sure you're using codes for the correct **r
 
 ## Reporting Problems
 
-If a cheat that should work doesn't, or you think a built-in cheat feature is broken, please [open an issue](https://github.com/nickybmon/OpenEmu-Silicon/issues/new/choose) and include:
+If a cheat that should work doesn't, or you think a built-in cheat feature is broken, please [open an issue](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues/new/choose) and include:
 
 - The system and game name (with region)
 - The exact code you tried

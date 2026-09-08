@@ -100,7 +100,7 @@ Save file formats occasionally differ between cores even when the extension matc
 
 1. Check if the cores use the same internal format (search the core's documentation).
 2. Use a standalone save converter tool for that system — these are available for common pairings like VBA→mGBA.
-3. If you're stuck, open an issue at [nickybmon/OpenEmu-Silicon](https://github.com/nickybmon/OpenEmu-Silicon/issues) with the system, ROM name, and both core names.
+3. If you're stuck, open an issue at [OpenEmu-Silicon/OpenEmu-Silicon](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/issues) with the system, ROM name, and both core names.
 
 ---
 

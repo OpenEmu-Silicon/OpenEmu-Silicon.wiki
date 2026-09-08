@@ -12,7 +12,7 @@ These instructions are for contributors who want to build OpenEmu-Silicon from s
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/nickybmon/OpenEmu-Silicon.git
+git clone https://github.com/OpenEmu-Silicon/OpenEmu-Silicon.git
 cd OpenEmu-Silicon
 ```
 
@@ -71,7 +71,7 @@ xcodebuild \
   build 2>&1 | tail -10
 ```
 
-> **Note:** The 4DO scheme was previously listed as "not configured for the build action" when using `-scheme 4DO`. The correct scheme is `OpenEmu + 4DO`. This was confirmed fixed in [PR #175](https://github.com/nickybmon/OpenEmu-Silicon/pull/175).
+> **Note:** The 4DO scheme was previously listed as "not configured for the build action" when using `-scheme 4DO`. The correct scheme is `OpenEmu + 4DO`. This was confirmed fixed in [PR #175](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/pull/175).
 
 After building a core, install it with the helper script:
 
@@ -101,4 +101,4 @@ codesign --force --sign - "$DEST"
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/nickybmon/OpenEmu-Silicon/blob/main/CONTRIBUTING.md) in the repository for the contribution workflow.
+See [CONTRIBUTING.md](https://github.com/OpenEmu-Silicon/OpenEmu-Silicon/blob/main/.github/CONTRIBUTING.md) in the repository for the contribution workflow.
