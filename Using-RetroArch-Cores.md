@@ -31,9 +31,16 @@ and it will keep working normally in RetroArch.
 ## Save states
 
 A save state only works in the core that wrote it, so **save states created with a
-RetroArch core cannot be restored.** Picking one opens the game on the native core
-and starts from the beginning; on Commodore 64, OpenEmu reports that no core is
-available. Nothing crashes.
+RetroArch core cannot be restored.**
+
+Picking one asks *"This save state was created with a different core. Do you want to
+switch to that core now?"*
+
+- **Cancel** starts the game on the native core from the beginning, without restoring.
+- **Change Core** reports that the core cannot be found — it no longer exists in any
+  version of OpenEmu, so there is nothing to switch to.
+
+Either way the state cannot be restored, and nothing crashes.
 
 **Battery saves are not affected.** In-game saves — the ones the game itself writes
 to its cartridge or memory card — are independent of the core and survive. Only save
