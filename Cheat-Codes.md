@@ -42,9 +42,12 @@ The code format you enter has to match what the system's emulator core understan
 | **Game Boy Advance** | GameShark / Action Replay (handled by mGBA) | varies — see Game Boy Advance code databases |
 | **Genesis / Mega Drive / Master System / Game Gear / Sega CD / SG-1000** | Game Genie, Action Replay | `RYGA-A6X4` |
 | **Nintendo DS** | Action Replay | varies — see DS code databases |
-| **ColecoVision** | Raw hex patches | varies |
+| **ColecoVision** | Raw hex patches (`ADDRESS:VALUE`) | `73B8:03` |
 | **Atari 2600** | Raw hex patches (`ADDRESS:VALUE`) | `80:FF` |
 | **PlayStation** | GameShark (12 hex chars: type byte + address + value) | `80097BA0 270F` |
+| **Saturn** | Action Replay (`TAAAAAAA VVVV`, 12 hex chars), raw hex (`ADDRESS:VALUE`) | `1060785C 270F` |
+| **Atari Lynx / Neo Geo Pocket / PC Engine / PC Engine CD / PC-FX / Virtual Boy / WonderSwan** | Raw hex patches (`ADDRESS:VALUE`) | `0080:FF` |
+| **Arcade** | Raw hex patches (`ADDRESS:VALUE`) | `C80B:63` |
 
 Multi-line cheats can be joined with `+` for any system. For example: `code1+code2+code3`.
 
@@ -195,7 +198,9 @@ The following systems do not have a cheat menu in OpenEmu-Silicon (yet). The **C
 | System |
 |--------|
 | 3DO |
+| Atari 8-bit |
 | Atari Jaguar |
+| Dreamcast |
 | GameCube |
 | Intellivision |
 | Sega Dreamcast |
