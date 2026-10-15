@@ -96,9 +96,13 @@ Imported cheats appear in the Cheats menu with a small database icon next to the
 
 When you remove an imported cheat, OpenEmu may ask "Did this cheat code work for you?" — your answer helps track which database cheats are reliable, and in the future could be used to consolidate feedback and give you ratings for existing codes.
 
-### Your feedback stays with you
+### Cheat Feedback
 
 Status marks and notes are saved on your machine, per game, so they're still there next time you come back to that game.
+
+They are also shared to CheatWorks.org, an open cheat feedback consolidation platform that helps figuring out if cheat codes work or not. The Browse Online Cheats window will show the global cheat ratings on the left side, if enough users already gave feeback for the codes on screen.
+
+You are still free to test all cheat codes - a cheat code that did not work for another user might still work for you.
 
 ---
 
@@ -147,6 +151,8 @@ Cheat Codes / Search are available for the following systems.
 |--------|------|
 | Arcade | MAME |
 | Atari 2600 | Stella |
+| Atari 5200 | Atari800 |
+| Atari 7800 | ProSystem |
 | Atari Lynx | Mednafen |
 | ColecoVision | CrabEmu |
 | Famicom Disk System | Nestopia |
@@ -156,21 +162,28 @@ Cheat Codes / Search are available for the following systems.
 | Game Gear | GenesisPlus |
 | Genesis / Mega Drive | GenesisPlus |
 | Master System | GenesisPlus |
+| MSX | blueMSX |
 | Neo Geo Pocket | Mednafen |
 | NES / Famicom | FCEU |
 | NES / Famicom | Nestopia |
 | Nintendo 64 | Mupen64Plus |
 | Nintendo DS | DeSmuME |
+| Odyssey² | O2EM |
 | PC Engine / TurboGrafx-16 | Mednafen |
 | PC Engine CD / TurboGrafx-CD | Mednafen |
 | PC-FX | Mednafen |
 | PlayStation | Mednafen |
+| Playstation Portable | PPSSPP |
+| Pokemon Mini | PokeMini |
+| Sega 32X | picodrive |
 | Sega CD | GenesisPlus |
 | Sega Saturn | Mednafen |
 | SG-1000 | GenesisPlus |
 | SNES / Super Famicom | BSNES |
 | SNES / Super Famicom | SNES9x |
+| Vectrex | VecXGL |
 | Virtual Boy | Mednafen |
+| Watara Supervision | Potator-Core |
 | WonderSwan / WonderSwan Color | Mednafen |
 
 ---
@@ -182,19 +195,10 @@ The following systems do not have a cheat menu in OpenEmu-Silicon (yet). The **C
 | System |
 |--------|
 | 3DO |
-| Atari 5200 |
-| Atari 7800 |
 | Atari Jaguar |
 | GameCube |
 | Intellivision |
-| MSX |
-| Odyssey² |
-| Playstation Portable |
-| Pokemon Mini |
-| Sega 32X |
 | Sega Dreamcast |
-| Vectrex |
-| Watara Supervision |
 | Wii |
 
 ---
